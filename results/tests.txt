@@ -1,0 +1,8 @@
+PASS: exact example from PDF
+PASS: all 24 neighbor orders
+PASS: open boundary, room, unreachable exit
+PASS: 9 invalid formats, binary input, CLI output isolation
+PASS: 25 generated mazes; paths valid; weighted optimum; BFS=Dijkstra at unit costs
+PASS: custom min-heap sort invariant
+PASS: large 512x512 maze, deep DFS snake
+ALL LOCAL TESTS PASSED (official checker not supplied)

@@ -1,0 +1,691 @@
+{
+  "official_personal": false,
+  "official_bench": false,
+  "personal": {
+    "rows": 25,
+    "cols": 20,
+    "order": "DLRU",
+    "vertices": 218,
+    "results": {
+      "DFS": {
+        "path": "RRDDRRRRDDLLLLDDLLDDDDRRDDDDRRUURRRRUUUURRRRDDDDLLDDRRRRDDDDRRDDDD",
+        "length": 66,
+        "visited": 67,
+        "peak": 67,
+        "cost": 318
+      },
+      "BFS": {
+        "path": "RRDDRRRRDDLLLLDDLLDDDDRRDDDDRRUURRRRUUUURRRRDDDDLLDDRRRRDDDDRRDDDD",
+        "length": 66,
+        "visited": 150,
+        "peak": 7,
+        "cost": 318
+      },
+      "Dijkstra": {
+        "path": "RRDDRRRRDDLLLLDDLLDDDDRRDDDDRRUURRRRUUUUUUUURRRRDDRRRRDDDDDDDDDDDDDDDD",
+        "length": 70,
+        "visited": 150,
+        "peak": 6,
+        "cost": 317
+      },
+      "A*": {
+        "path": "RRDDRRRRDDLLLLDDLLDDDDRRDDDDRRUURRRRUUUUUUUURRRRDDRRRRDDDDDDDDDDDDDDDD",
+        "length": 70,
+        "visited": 150,
+        "peak": 6,
+        "cost": 317
+      }
+    }
+  },
+  "weighted": [
+    {
+      "name": "Персональный (демо)",
+      "results": {
+        "DFS": {
+          "path": "RRDDRRRRDDLLLLDDLLDDDDRRDDDDRRUURRRRUUUURRRRDDDDLLDDRRRRDDDDRRDDDD",
+          "length": 66,
+          "visited": 67,
+          "peak": 67,
+          "cost": 318
+        },
+        "BFS": {
+          "path": "RRDDRRRRDDLLLLDDLLDDDDRRDDDDRRUURRRRUUUURRRRDDDDLLDDRRRRDDDDRRDDDD",
+          "length": 66,
+          "visited": 150,
+          "peak": 7,
+          "cost": 318
+        },
+        "Dijkstra": {
+          "path": "RRDDRRRRDDLLLLDDLLDDDDRRDDDDRRUURRRRUUUUUUUURRRRDDRRRRDDDDDDDDDDDDDDDD",
+          "length": 70,
+          "visited": 150,
+          "peak": 6,
+          "cost": 317
+        },
+        "A*": {
+          "path": "RRDDRRRRDDLLLLDDLLDDDDRRDDDDRRUURRRRUUUUUUUURRRRDDRRRRDDDDDDDDDDDDDDDD",
+          "length": 70,
+          "visited": 150,
+          "peak": 6,
+          "cost": 317
+        }
+      }
+    },
+    {
+      "name": "Комната 30×30",
+      "results": {
+        "DFS": {
+          "path": "DDDDDDDDDDDDDDDDDDDDDDDDDDDDDRRRRRRRRRRRRRRRRRRRRRRRRRRRRR",
+          "length": 58,
+          "visited": 59,
+          "peak": 59,
+          "cost": 292
+        },
+        "BFS": {
+          "path": "DDDDDDDDDDDDDDDDDDDDDDDDDDDDDRRRRRRRRRRRRRRRRRRRRRRRRRRRRR",
+          "length": 58,
+          "visited": 900,
+          "peak": 30,
+          "cost": 292
+        },
+        "Dijkstra": {
+          "path": "DDRDRDDDRDRRDRDDDRDRRDDDDDRDDRDDDDRRRRRRDDRDRDRRRRDRRRRRRD",
+          "length": 58,
+          "visited": 899,
+          "peak": 61,
+          "cost": 180
+        },
+        "A*": {
+          "path": "DDRDRDDDRDRRDRDDDRDRRDDDDDRDDRDDDDRRRRRRDDRDRDRRRRDRRRRRRD",
+          "length": 58,
+          "visited": 897,
+          "peak": 75,
+          "cost": 180
+        }
+      }
+    },
+    {
+      "name": "Лабиринт 31×31",
+      "results": {
+        "DFS": {
+          "path": "DDRRRRRRRRUURRRRRRDDLLLLDDRRRRDDRRDDLLDDLLLLDDLLDDRRDDDDDDLLUULLLLDDLLDDLLDDRRDDLLDDRRRRRRUUUURRDDRRDDRRRRRRRRRRRRUUUULLUULLUULLUULLUUUUUURRRRUUUUUURRDDRRDDRRUUUURRRRDDDDLLDDLLDDRRRRDDDDDDDDDDDDLLLLDDRRRR",
+          "length": 204,
+          "visited": 319,
+          "peak": 205,
+          "cost": 1041
+        },
+        "BFS": {
+          "path": "DDRRRRRRRRUURRRRRRDDLLLLDDRRRRDDRRDDLLDDLLLLDDLLDDRRDDDDDDLLUULLLLDDLLDDLLDDRRDDLLDDRRRRRRUUUURRDDRRDDRRRRRRRRRRRRUUUUUURRUURRRRDDDDDDLLLLDDRRRR",
+          "length": 144,
+          "visited": 387,
+          "peak": 9,
+          "cost": 732
+        },
+        "Dijkstra": {
+          "path": "DDRRRRRRRRUURRRRRRDDLLLLDDRRRRDDRRDDLLDDLLLLDDLLDDRRDDDDDDLLUULLLLDDLLDDLLDDRRDDLLDDRRRRRRUUUURRDDRRDDRRRRRRRRUURRUURRUURRUURRRRDDDDDDLLLLDDRRRR",
+          "length": 144,
+          "visited": 409,
+          "peak": 10,
+          "cost": 723
+        },
+        "A*": {
+          "path": "DDRRRRRRRRUURRRRRRDDLLLLDDRRRRDDRRDDLLDDLLLLDDLLDDRRDDDDDDLLUULLLLDDLLDDLLDDRRDDLLDDRRRRRRUUUURRDDRRDDRRRRRRRRUURRUURRUURRUURRRRDDDDDDLLLLDDRRRR",
+          "length": 144,
+          "visited": 385,
+          "peak": 9,
+          "cost": 723
+        }
+      }
+    }
+  ],
+  "bench": [
+    {
+      "name": "8x8",
+      "rows": 8,
+      "cols": 8,
+      "n": 64,
+      "DFS": {
+        "median": 0.071087,
+        "min": 0.070547,
+        "max": 0.102115,
+        "samples": [
+          0.090347,
+          0.071087,
+          0.070837,
+          0.071008,
+          0.102115,
+          0.071238,
+          0.070547
+        ],
+        "visited": 61,
+        "peak": 60
+      },
+      "BFS": {
+        "median": 0.057547,
+        "min": 0.057196,
+        "max": 0.073912,
+        "samples": [
+          0.058608,
+          0.058027,
+          0.057547,
+          0.057196,
+          0.057216,
+          0.073912,
+          0.057487
+        ],
+        "visited": 61,
+        "peak": 8
+      }
+    },
+    {
+      "name": "16x8",
+      "rows": 16,
+      "cols": 8,
+      "n": 128,
+      "DFS": {
+        "median": 0.146281,
+        "min": 0.14596,
+        "max": 0.160513,
+        "samples": [
+          0.146281,
+          0.146171,
+          0.14596,
+          0.146251,
+          0.160513,
+          0.157849,
+          0.146842
+        ],
+        "visited": 125,
+        "peak": 124
+      },
+      "BFS": {
+        "median": 0.118399,
+        "min": 0.117598,
+        "max": 0.161765,
+        "samples": [
+          0.117598,
+          0.118419,
+          0.135125,
+          0.118289,
+          0.118319,
+          0.161765,
+          0.118399
+        ],
+        "visited": 125,
+        "peak": 9
+      }
+    },
+    {
+      "name": "16x16",
+      "rows": 16,
+      "cols": 16,
+      "n": 256,
+      "DFS": {
+        "median": 0.319563,
+        "min": 0.294245,
+        "max": 0.40371,
+        "samples": [
+          0.327535,
+          0.319563,
+          0.296028,
+          0.31076,
+          0.294245,
+          0.38362,
+          0.40371
+        ],
+        "visited": 253,
+        "peak": 252
+      },
+      "BFS": {
+        "median": 0.254135,
+        "min": 0.239011,
+        "max": 0.306173,
+        "samples": [
+          0.277139,
+          0.239763,
+          0.239152,
+          0.239011,
+          0.254135,
+          0.263068,
+          0.306173
+        ],
+        "visited": 253,
+        "peak": 16
+      }
+    },
+    {
+      "name": "32x16",
+      "rows": 32,
+      "cols": 16,
+      "n": 512,
+      "DFS": {
+        "median": 0.665356,
+        "min": 0.616612,
+        "max": 0.891627,
+        "samples": [
+          0.891627,
+          0.714691,
+          0.642751,
+          0.665356,
+          0.633548,
+          0.616612,
+          0.724916
+        ],
+        "visited": 509,
+        "peak": 508
+      },
+      "BFS": {
+        "median": 0.522901,
+        "min": 0.505024,
+        "max": 0.817626,
+        "samples": [
+          0.52282,
+          0.817626,
+          0.532335,
+          0.522901,
+          0.543331,
+          0.519866,
+          0.505024
+        ],
+        "visited": 509,
+        "peak": 17
+      }
+    },
+    {
+      "name": "32x32",
+      "rows": 32,
+      "cols": 32,
+      "n": 1024,
+      "DFS": {
+        "median": 1.427058,
+        "min": 1.320196,
+        "max": 3.778783,
+        "samples": [
+          1.320196,
+          3.778783,
+          1.427058,
+          1.391254,
+          1.320717,
+          1.550844,
+          1.635353
+        ],
+        "visited": 1021,
+        "peak": 1020
+      },
+      "BFS": {
+        "median": 1.145332,
+        "min": 1.069757,
+        "max": 1.517394,
+        "samples": [
+          1.358984,
+          1.131139,
+          1.145332,
+          1.517394,
+          1.090759,
+          1.250991,
+          1.069757
+        ],
+        "visited": 1021,
+        "peak": 32
+      }
+    },
+    {
+      "name": "64x32",
+      "rows": 64,
+      "cols": 32,
+      "n": 2048,
+      "DFS": {
+        "median": 2.715856,
+        "min": 2.6396,
+        "max": 2.852703,
+        "samples": [
+          2.701343,
+          2.802236,
+          2.824911,
+          2.715856,
+          2.673011,
+          2.852703,
+          2.6396
+        ],
+        "visited": 2045,
+        "peak": 2044
+      },
+      "BFS": {
+        "median": 2.337163,
+        "min": 2.149329,
+        "max": 2.817469,
+        "samples": [
+          2.152113,
+          2.149329,
+          2.483034,
+          2.817469,
+          2.337163,
+          2.239205,
+          2.564617
+        ],
+        "visited": 2045,
+        "peak": 33
+      }
+    },
+    {
+      "name": "64x64",
+      "rows": 64,
+      "cols": 64,
+      "n": 4096,
+      "DFS": {
+        "median": 5.841902,
+        "min": 5.507867,
+        "max": 6.008733,
+        "samples": [
+          5.841902,
+          5.836874,
+          5.641458,
+          6.008733,
+          5.507867,
+          5.880339,
+          5.842332
+        ],
+        "visited": 4093,
+        "peak": 4092
+      },
+      "BFS": {
+        "median": 4.743251,
+        "min": 4.631481,
+        "max": 5.231659,
+        "samples": [
+          4.631481,
+          4.743251,
+          4.977144,
+          4.704943,
+          4.914169,
+          4.733076,
+          5.231659
+        ],
+        "visited": 4093,
+        "peak": 64
+      }
+    },
+    {
+      "name": "128x64",
+      "rows": 128,
+      "cols": 64,
+      "n": 8192,
+      "DFS": {
+        "median": 11.707669,
+        "min": 11.042564,
+        "max": 17.422038,
+        "samples": [
+          11.707669,
+          17.422038,
+          11.307524,
+          11.042564,
+          12.299022,
+          11.190707,
+          12.258302
+        ],
+        "visited": 8189,
+        "peak": 8188
+      },
+      "BFS": {
+        "median": 9.473622,
+        "min": 8.885803,
+        "max": 9.873005,
+        "samples": [
+          9.546161,
+          9.447893,
+          9.570338,
+          9.201541,
+          8.885803,
+          9.473622,
+          9.873005
+        ],
+        "visited": 8189,
+        "peak": 65
+      }
+    },
+    {
+      "name": "128x128",
+      "rows": 128,
+      "cols": 128,
+      "n": 16384,
+      "DFS": {
+        "median": 24.125782,
+        "min": 23.09195,
+        "max": 30.830267,
+        "samples": [
+          24.125782,
+          30.830267,
+          25.114287,
+          23.953972,
+          23.09195,
+          23.540827,
+          25.222831
+        ],
+        "visited": 16381,
+        "peak": 16380
+      },
+      "BFS": {
+        "median": 19.720693,
+        "min": 18.513508,
+        "max": 20.265066,
+        "samples": [
+          19.002237,
+          19.720693,
+          19.225053,
+          19.927926,
+          20.265066,
+          18.513508,
+          19.967236
+        ],
+        "visited": 16381,
+        "peak": 128
+      }
+    },
+    {
+      "name": "256x128",
+      "rows": 256,
+      "cols": 128,
+      "n": 32768,
+      "DFS": {
+        "median": 49.482745,
+        "min": 47.043167,
+        "max": 54.391837,
+        "samples": [
+          49.914808,
+          53.877318,
+          48.884892,
+          49.482745,
+          54.391837,
+          47.344082,
+          47.043167
+        ],
+        "visited": 32765,
+        "peak": 32764
+      },
+      "BFS": {
+        "median": 38.67756,
+        "min": 36.637607,
+        "max": 39.099919,
+        "samples": [
+          38.695798,
+          36.637607,
+          38.961991,
+          37.52015,
+          38.67756,
+          37.59923,
+          39.099919
+        ],
+        "visited": 32765,
+        "peak": 129
+      }
+    },
+    {
+      "name": "256x256",
+      "rows": 256,
+      "cols": 256,
+      "n": 65536,
+      "DFS": {
+        "median": 102.670832,
+        "min": 88.947285,
+        "max": 107.847367,
+        "samples": [
+          107.847367,
+          98.210649,
+          102.670832,
+          88.947285,
+          104.008233,
+          106.074798,
+          98.606735
+        ],
+        "visited": 65533,
+        "peak": 65532
+      },
+      "BFS": {
+        "median": 77.15958,
+        "min": 74.78507,
+        "max": 83.575529,
+        "samples": [
+          74.78507,
+          77.15958,
+          77.744324,
+          83.575529,
+          76.611612,
+          75.773534,
+          80.297954
+        ],
+        "visited": 65533,
+        "peak": 256
+      }
+    },
+    {
+      "name": "512x256",
+      "rows": 512,
+      "cols": 256,
+      "n": 131072,
+      "DFS": {
+        "median": 208.872136,
+        "min": 200.79757,
+        "max": 215.847982,
+        "samples": [
+          203.100381,
+          215.760669,
+          208.872136,
+          200.79757,
+          207.245868,
+          215.847982,
+          211.298782
+        ],
+        "visited": 131069,
+        "peak": 131068
+      },
+      "BFS": {
+        "median": 167.381637,
+        "min": 162.822204,
+        "max": 169.071541,
+        "samples": [
+          167.713839,
+          169.071541,
+          167.381637,
+          164.773854,
+          162.822204,
+          167.061141,
+          167.724365
+        ],
+        "visited": 131069,
+        "peak": 257
+      }
+    },
+    {
+      "name": "512x512",
+      "rows": 512,
+      "cols": 512,
+      "n": 262144,
+      "DFS": {
+        "median": 444.698846,
+        "min": 435.59859,
+        "max": 453.706263,
+        "samples": [
+          444.698846,
+          435.59859,
+          437.530731,
+          452.750009,
+          435.718861,
+          453.706263,
+          447.232387
+        ],
+        "visited": 262141,
+        "peak": 262140
+      },
+      "BFS": {
+        "median": 351.303027,
+        "min": 342.001505,
+        "max": 369.870786,
+        "samples": [
+          344.125596,
+          350.10743,
+          342.001505,
+          351.303027,
+          369.870786,
+          357.478743,
+          362.67638
+        ],
+        "visited": 262141,
+        "peak": 512
+      }
+    }
+  ],
+  "memory": [
+    {
+      "size": 16,
+      "snake_v": 135,
+      "snake_dfs": 135,
+      "snake_bfs": 1,
+      "room_v": 256,
+      "room_dfs": 31,
+      "room_bfs": 16
+    },
+    {
+      "size": 32,
+      "snake_v": 527,
+      "snake_dfs": 527,
+      "snake_bfs": 1,
+      "room_v": 1024,
+      "room_dfs": 63,
+      "room_bfs": 32
+    },
+    {
+      "size": 64,
+      "snake_v": 2079,
+      "snake_dfs": 2079,
+      "snake_bfs": 1,
+      "room_v": 4096,
+      "room_dfs": 127,
+      "room_bfs": 64
+    },
+    {
+      "size": 128,
+      "snake_v": 8255,
+      "snake_dfs": 8255,
+      "snake_bfs": 1,
+      "room_v": 16384,
+      "room_dfs": 255,
+      "room_bfs": 128
+    },
+    {
+      "size": 256,
+      "snake_v": 32895,
+      "snake_dfs": 32895,
+      "snake_bfs": 1,
+      "room_v": 65536,
+      "room_dfs": 511,
+      "room_bfs": 256
+    }
+  ],
+  "recursion_limit": 1000,
+  "recursion_max": 996,
+  "recursion_first_fail": 997,
+  "iterative_demo": 262144,
+  "python": "3.12.16",
+  "system": "Linux-6.18.64-x86_64-with-glibc2.41",
+  "repeats": 7
+}

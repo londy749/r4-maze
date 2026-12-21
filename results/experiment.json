@@ -1,0 +1,226 @@
+{
+  "official_personal": false,
+  "personal": {
+    "rows": 25,
+    "cols": 20,
+    "order": "DLRU",
+    "vertices": 218,
+    "results": {
+      "DFS": {
+        "path": "RRDDRRRRDDLLLLDDLLDDDDRRDDDDRRUURRRRUUUURRRRDDDDLLDDRRRRDDDDRRDDDD",
+        "length": 66,
+        "visited": 67,
+        "peak": 67,
+        "cost": 318
+      },
+      "BFS": {
+        "path": "RRDDRRRRDDLLLLDDLLDDDDRRDDDDRRUURRRRUUUURRRRDDDDLLDDRRRRDDDDRRDDDD",
+        "length": 66,
+        "visited": 150,
+        "peak": 7,
+        "cost": 318
+      },
+      "Dijkstra": {
+        "path": "RRDDRRRRDDLLLLDDLLDDDDRRDDDDRRUURRRRUUUUUUUURRRRDDRRRRDDDDDDDDDDDDDDDD",
+        "length": 70,
+        "visited": 150,
+        "peak": 6,
+        "cost": 317
+      },
+      "A*": {
+        "path": "RRDDRRRRDDLLLLDDLLDDDDRRDDDDRRUURRRRUUUUUUUURRRRDDRRRRDDDDDDDDDDDDDDDD",
+        "length": 70,
+        "visited": 150,
+        "peak": 6,
+        "cost": 317
+      }
+    }
+  },
+  "weighted": [
+    {
+      "name": "Personal",
+      "results": {
+        "DFS": {
+          "path": "RRDDRRRRDDLLLLDDLLDDDDRRDDDDRRUURRRRUUUURRRRDDDDLLDDRRRRDDDDRRDDDD",
+          "length": 66,
+          "visited": 67,
+          "peak": 67,
+          "cost": 318
+        },
+        "BFS": {
+          "path": "RRDDRRRRDDLLLLDDLLDDDDRRDDDDRRUURRRRUUUURRRRDDDDLLDDRRRRDDDDRRDDDD",
+          "length": 66,
+          "visited": 150,
+          "peak": 7,
+          "cost": 318
+        },
+        "Dijkstra": {
+          "path": "RRDDRRRRDDLLLLDDLLDDDDRRDDDDRRUURRRRUUUUUUUURRRRDDRRRRDDDDDDDDDDDDDDDD",
+          "length": 70,
+          "visited": 150,
+          "peak": 6,
+          "cost": 317
+        },
+        "A*": {
+          "path": "RRDDRRRRDDLLLLDDLLDDDDRRDDDDRRUURRRRUUUUUUUURRRRDDRRRRDDDDDDDDDDDDDDDD",
+          "length": 70,
+          "visited": 150,
+          "peak": 6,
+          "cost": 317
+        }
+      }
+    },
+    {
+      "name": "Комната 30×30",
+      "results": {
+        "DFS": {
+          "path": "DDDDDDDDDDDDDDDDDDDDDDDDDDDDDRRRRRRRRRRRRRRRRRRRRRRRRRRRRR",
+          "length": 58,
+          "visited": 59,
+          "peak": 59,
+          "cost": 292
+        },
+        "BFS": {
+          "path": "DDDDDDDDDDDDDDDDDDDDDDDDDDDDDRRRRRRRRRRRRRRRRRRRRRRRRRRRRR",
+          "length": 58,
+          "visited": 900,
+          "peak": 30,
+          "cost": 292
+        },
+        "Dijkstra": {
+          "path": "DDRDRDDDRDRRDRDDDRDRRDDDDDRDDRDDDDRRRRRRDDRDRDRRRRDRRRRRRD",
+          "length": 58,
+          "visited": 899,
+          "peak": 61,
+          "cost": 180
+        },
+        "A*": {
+          "path": "DDRDRDDDRDRRDRDDDRDRRDDDDDRDDRDDDDRRRRRRDDRDRDRRRRDRRRRRRD",
+          "length": 58,
+          "visited": 897,
+          "peak": 75,
+          "cost": 180
+        }
+      }
+    },
+    {
+      "name": "Недостижимый выход",
+      "results": {
+        "DFS": {
+          "path": null,
+          "length": -1,
+          "visited": 97,
+          "peak": 96,
+          "cost": null
+        },
+        "BFS": {
+          "path": null,
+          "length": -1,
+          "visited": 97,
+          "peak": 10,
+          "cost": null
+        },
+        "Dijkstra": {
+          "path": null,
+          "length": -1,
+          "visited": 97,
+          "peak": 20,
+          "cost": null
+        },
+        "A*": {
+          "path": null,
+          "length": -1,
+          "visited": 97,
+          "peak": 22,
+          "cost": null
+        }
+      }
+    },
+    {
+      "name": "Лабиринт 31×31",
+      "results": {
+        "DFS": {
+          "path": "DDRRRRRRRRUURRRRRRDDLLLLDDRRRRDDRRDDLLDDLLLLDDLLDDRRDDDDDDLLUULLLLDDLLDDLLDDRRDDLLDDRRRRRRUUUURRDDRRDDRRRRRRRRRRRRUUUULLUULLUULLUULLUUUUUURRRRUUUUUURRDDRRDDRRUUUURRRRDDDDLLDDLLDDRRRRDDDDDDDDDDDDLLLLDDRRRR",
+          "length": 204,
+          "visited": 319,
+          "peak": 205,
+          "cost": 1041
+        },
+        "BFS": {
+          "path": "DDRRRRRRRRUURRRRRRDDLLLLDDRRRRDDRRDDLLDDLLLLDDLLDDRRDDDDDDLLUULLLLDDLLDDLLDDRRDDLLDDRRRRRRUUUURRDDRRDDRRRRRRRRRRRRUUUUUURRUURRRRDDDDDDLLLLDDRRRR",
+          "length": 144,
+          "visited": 387,
+          "peak": 9,
+          "cost": 732
+        },
+        "Dijkstra": {
+          "path": "DDRRRRRRRRUURRRRRRDDLLLLDDRRRRDDRRDDLLDDLLLLDDLLDDRRDDDDDDLLUULLLLDDLLDDLLDDRRDDLLDDRRRRRRUUUURRDDRRDDRRRRRRRRUURRUURRUURRUURRRRDDDDDDLLLLDDRRRR",
+          "length": 144,
+          "visited": 409,
+          "peak": 10,
+          "cost": 723
+        },
+        "A*": {
+          "path": "DDRRRRRRRRUURRRRRRDDLLLLDDRRRRDDRRDDLLDDLLLLDDLLDDRRDDDDDDLLUULLLLDDLLDDLLDDRRDDLLDDRRRRRRUUUURRDDRRDDRRRRRRRRUURRUURRUURRUURRRRDDDDDDLLLLDDRRRR",
+          "length": 144,
+          "visited": 385,
+          "peak": 9,
+          "cost": 723
+        }
+      }
+    }
+  ],
+  "memory": [
+    {
+      "size": 16,
+      "snake_v": 135,
+      "snake_dfs": 135,
+      "snake_bfs": 1,
+      "room_v": 256,
+      "room_dfs": 31,
+      "room_bfs": 16
+    },
+    {
+      "size": 32,
+      "snake_v": 527,
+      "snake_dfs": 527,
+      "snake_bfs": 1,
+      "room_v": 1024,
+      "room_dfs": 63,
+      "room_bfs": 32
+    },
+    {
+      "size": 64,
+      "snake_v": 2079,
+      "snake_dfs": 2079,
+      "snake_bfs": 1,
+      "room_v": 4096,
+      "room_dfs": 127,
+      "room_bfs": 64
+    },
+    {
+      "size": 128,
+      "snake_v": 8255,
+      "snake_dfs": 8255,
+      "snake_bfs": 1,
+      "room_v": 16384,
+      "room_dfs": 255,
+      "room_bfs": 128
+    },
+    {
+      "size": 256,
+      "snake_v": 32895,
+      "snake_dfs": 32895,
+      "snake_bfs": 1,
+      "room_v": 65536,
+      "room_dfs": 511,
+      "room_bfs": 256
+    }
+  ],
+  "recursion_limit": 1000,
+  "recursion_max": 996,
+  "recursion_first_fail": 997,
+  "iterative_demo": 262144,
+  "python": "3.14.0",
+  "system": "Windows-11-10.0.26300-SP0"
+}
